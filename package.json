@@ -1,0 +1,39 @@
+{
+  "name": "kutub-mcp",
+  "version": "0.1.0",
+  "description": "موصّل MCP للمكتبة الإسلامية: المصحف (رواية حفص، مطابق لمصحف مجمع الملك فهد)، ثم كتب الحديث والتفسير",
+  "type": "module",
+  "main": "src/server.js",
+  "bin": {
+    "kutub-mcp": "bin/stdio.js"
+  },
+  "scripts": {
+    "start": "node bin/http.js",
+    "stdio": "node bin/stdio.js",
+    "test": "node --test",
+    "update-quran": "node scripts/update-quran.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "quran",
+    "قرآن",
+    "arabic",
+    "islam",
+    "claude"
+  ],
+  "files": [
+    "bin",
+    "src",
+    "data",
+    "scripts"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "arabic-match": "^0.6.0",
+    "zod": "^4.6.7"
+  }
+}
