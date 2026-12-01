@@ -4,7 +4,7 @@ import http from 'node:http';
 import { StreamableHTTPServerTransport } from '@modelcontextprotocol/sdk/server/streamableHttp.js';
 import { createServer } from '../src/server.js';
 import { TOTAL_AYAT } from '../src/quran.js';
-const stats = { ayat: TOTAL_AYAT, content: ['quran'] };
+const stats = { ayat: TOTAL_AYAT, content: ['quran', 'tafsir: moyassar, mokhtasar, saadi'] };
 
 const PORT = process.env.PORT || 3000;
 const json = (res, code, obj) => { res.writeHead(code, { 'content-type': 'application/json; charset=utf-8' }); res.end(JSON.stringify(obj)); };
