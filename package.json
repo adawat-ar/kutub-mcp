@@ -1,6 +1,6 @@
 {
   "name": "kutub-mcp",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "موصّل MCP للمكتبة الإسلامية: المصحف (رواية حفص، مطابق لمصحف مجمع الملك فهد)، ثم كتب الحديث والتفسير",
   "type": "module",
   "main": "src/server.js",

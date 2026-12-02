@@ -12,7 +12,7 @@ const fmt = (x) => `﴿${x.text}﴾ [${x.surahName}: ${x.ayah}]`;
 
 export function createServer() {
   const server = new McpServer(
-    { name: 'kutub-mcp', title: 'المكتبة الإسلامية', version: '0.2.0' },
+    { name: 'kutub-mcp', title: 'المكتبة الإسلامية', version: '0.2.1' },
     {
       instructions:
         'موصّل المكتبة الإسلامية. يحتوي حاليًا: المصحف الشريف كاملًا (رواية حفص، 6236 آية)، والتفاسير: التفسير الميسّر (مجمع الملك فهد)، والمختصر في التفسير (مركز تفسير)، وتفسير السعدي. ' +
